@@ -134,6 +134,9 @@ quick_cv_update("~/Downloads/My_New_CV.pdf")
 
 ## Change Log
 
+**2026-12-15**
+- Added *The Introduction and Passage of Pro- and Anti-Vaccine Legislation in the U.S. States, 2019-2023* (with Shaun Bowler, Adam Hobbs, and Richard Carpiano) to Working Papers on the CV and `projects.qmd`. Working title assigned for the listing (the drafts are untitled); no Current Projects blurb. Source project at `~/Desktop/Vaccine project`. Recompiled CV, re-rendered, pushed.
+
 **2026-09-06**
 - Added Nazita Lajevardi and Hannah Walker as coauthors on *Race, Party, or Both?* (CV + both mentions in `projects.qmd`).
 - Added the ICE detentions project to the site and CV as *Enforcement on the Ground: ICE Detentions and Online Reviews of Mexican Restaurants* (working title assigned for the listing; no coauthors listed). Current Projects blurb under Naturalistic Data describes the pipeline (DDP FOIA detention records FY12-23, facility geocoding, Yelp + Google AZ review panels, reviewer-composition and sentiment outcomes) without claiming findings, since results are still exploratory. Added to Working Papers on both.
