@@ -67,7 +67,7 @@ Personal academic website built with Quarto, deployed to GitHub Pages.
   - Online political behavior
   - Text as data, social media data, and survey methodology
 - **Publication:** "Strategic Considerations and Support for Direct Democracy" in *Electoral Studies*
-- **Revise and resubmit:** Group Threat & Solidarity (Yelp/Mexican restaurants, with Hobbs and Collingwood), R&R at Public Opinion Quarterly
+- **Conditionally accepted:** Group Threat & Solidarity (Yelp/Mexican restaurants, with Hobbs and Collingwood), conditionally accepted at Public Opinion Quarterly (2026-12-22); listed under Publications
 - **Under review:** 4 papers (Deserving Debtors, Buying Love? How Government Benefits Shape Immigrant Political Attachment, Home Sweet Home/FREI, Home is Where the... Immigration Attitudes Are?)
 - **Current projects:** Naturalistic data and political attitudes (Yelp/Google Reviews), PASI (immigrant integration panel study, data from Université Laval postdoc)
 - **Working papers:** 9 papers listed, including Enforcement on the Ground (ICE detentions x Yelp/Google reviews of Mexican restaurants, solo, source project at `~/Desktop/ICE project`), BLM Protests and Online Reviews of Black-Owned Businesses (with Hobbs, Onursal, and Garnett), In the Line of Fire (gun retailers/mass shootings, with Oklobdzija), Rating the Reckoning (#MeToo/Kavanaugh, women-led businesses, with Hobbs), and Race, Party, or Both? (racially polarized voting after Callais, with Collingwood, Lajevardi, and Walker)
@@ -133,6 +133,9 @@ quick_cv_update("~/Downloads/My_New_CV.pdf")
 ---
 
 ## Change Log
+
+**2026-12-22**
+- *Group Threat and Solidarity* (with Hobbs and Collingwood) conditionally accepted at *Public Opinion Quarterly*. Moved it from "Revise and Resubmit" to Publications (listed first, as "Conditionally accepted at") on the CV and in `projects.qmd`, removed the now-empty Revise and Resubmit section from both, and updated its Current Projects blurb status. Recompiled CV, re-rendered, pushed.
 
 **2026-12-15**
 - Added *The Introduction and Passage of Pro- and Anti-Vaccine Legislation in the U.S. States, 2019-2023* (with Shaun Bowler, Adam Hobbs, and Richard Carpiano) to Working Papers on the CV and `projects.qmd`. Working title assigned for the listing (the drafts are untitled); no Current Projects blurb. Source project at `~/Desktop/Vaccine project`. Recompiled CV, re-rendered, pushed.
