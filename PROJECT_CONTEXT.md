@@ -136,6 +136,7 @@ quick_cv_update("~/Downloads/My_New_CV.pdf")
 
 **2026-12-22**
 - *Group Threat and Solidarity* (with Hobbs and Collingwood) conditionally accepted at *Public Opinion Quarterly*. Moved it from "Revise and Resubmit" to Publications (listed first, as "Conditionally accepted at") on the CV and in `projects.qmd`, removed the now-empty Revise and Resubmit section from both, and updated its Current Projects blurb status. Recompiled CV, re-rendered, pushed.
+- Resume: changed the same paper's status to "Conditionally accepted at *Public Opinion Quarterly*" in the source `~/Desktop/Non academic jobs/Alex_Ross_Resume_with_pubs.tex`, recompiled with pdflatex (one page, no other text change), and replaced `files/Alex_Ross_Resume.pdf` and `docs/files/Alex_Ross_Resume.pdf`. Pushed.
 
 **2026-12-15**
 - Added *The Introduction and Passage of Pro- and Anti-Vaccine Legislation in the U.S. States, 2019-2023* (with Shaun Bowler, Adam Hobbs, and Richard Carpiano) to Working Papers on the CV and `projects.qmd`. Working title assigned for the listing (the drafts are untitled); no Current Projects blurb. Source project at `~/Desktop/Vaccine project`. Recompiled CV, re-rendered, pushed.
